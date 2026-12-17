@@ -50,9 +50,9 @@ Olist connects small sellers with customers across Brazil. Management wants to k
 ## 🗄️ SQL Results (MySQL)
 | Overall KPIs | On time vs late |
 |---|---|
-| ![](images/sql_q2_kpis.png) | ![](images/sql_q3_on_time_vs_late.png) |
+| | ![](images/sql_q2_kpis.png.png) | ![](images/sql_q3_on_time_vs_late.png.png) |
 
-![](images/sql_q12_revenue_at_risk.png)
+![](images/sql_q12_revenue_at_risk.png.png)
 
 ## 🛠️ Process
 1. **Data validation & cleaning (Python):**
