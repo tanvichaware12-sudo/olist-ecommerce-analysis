@@ -48,9 +48,16 @@ Olist connects small sellers with customers across Brazil. Management wants to k
 | ![](images/05_revenue_by_state.png) | |
 
 ## 🗄️ SQL Results (MySQL)
-| Overall KPIs | On time vs late |
-|---|---|
-| | ![](images/sql_q2_kpis.png.png) | ![](images/sql_q3_on_time_vs_late.png.png) |
+
+**Overall KPIs**
+
+![](images/sql_q3_on_time_vs_late.png.png)
+
+**On time vs late (key insight)**
+
+![](images/sql_q2_kpis.png.png)
+
+**Revenue at risk**
 
 ![](images/sql_q12_revenue_at_risk.png.png)
 
