@@ -1,8 +1,0 @@
-table,issue,action,rows_affected
-orders,5 date columns stored as text,Converted to datetime,99441
-orders,Delivered orders with no delivery date,"Kept for sales, excluded from delivery analysis",8
-orders,Delivered before purchase (impossible),Checked - none found,0
-reviews,Comment text with commas split into extra columns,"Dropped text columns, kept score (all scores valid 1-5)",60
-reviews,Orders with more than one review,Kept the latest review per order,559
-order_items,Multiple product rows per order,Summed price and freight per order,112650
-orders,"Incomplete months (2016, Sep-Oct 2018) have very few orders",Excluded from monthly trend only,267
