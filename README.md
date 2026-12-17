@@ -1,7 +1,7 @@
 # 🚚 Olist E-Commerce: Delivery Performance & Customer Satisfaction
 
-![Dashboard Page 1](images/dashboard_page1.png)
-![Dashboard Page 2](images/dashboard_page2.png)
+![Dashboard Page 1](images/dashboard_page1.png.png)
+![Dashboard Page 2](images/dashboard_page2.png.png)
 
 **Tools:** Excel · SQL (MySQL) · Python (pandas, matplotlib) · Power BI
 **Dataset:** [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce): real, anonymised orders from a Brazilian marketplace (2016–2018). This project uses 4 of its 9 tables: orders, order items, customers and reviews.
